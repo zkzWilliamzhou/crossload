@@ -1,0 +1,6 @@
+{
+  "name": "crossload-exports-string",
+  "version": "1.0.0",
+  "exports": "./entry.js",
+  "main": "./main.js"
+}

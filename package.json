@@ -1,0 +1,14 @@
+{
+  "name": "crossload",
+  "version": "0.1.0",
+  "description": "A runtime compatibility matrix that really loads an npm package entry point under ESM, CJS, Worker and no-DOM conditions.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
+  "bin": { "crossload": "./src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["esm", "cjs", "compatibility", "package", "worker", "zero-dependency"],
+  "license": "MIT",
+  "sideEffects": false
+}

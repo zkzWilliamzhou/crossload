@@ -1,0 +1,6 @@
+{
+  "name": "crossload-forged-fd3",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "./index.js"
+}

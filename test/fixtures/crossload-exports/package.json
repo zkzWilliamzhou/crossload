@@ -1,0 +1,14 @@
+{
+  "name": "crossload-exports",
+  "version": "1.0.0",
+  "exports": {
+    ".": {
+      "import": "./import.js",
+      "module": "./module-entry.js",
+      "default": "./default.js",
+      "require": "./require.js"
+    }
+  },
+  "module": "./module.js",
+  "main": "./main.js"
+}
