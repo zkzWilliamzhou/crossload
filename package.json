@@ -5,4 +5,10 @@
   "type": "module",
   "engines": { "node": ">=20" },
   "exports": { ".": "./src/index.js", "./package.json": "./package.json" },
-  "files": []
+  "bin": { "crossload": "./src/cli.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["esm", "cjs", "compatibility", "package", "worker", "zero-dependency"],
+  "license": "MIT",
+  "sideEffects": false
+}
